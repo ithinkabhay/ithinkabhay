@@ -55,25 +55,6 @@ Building scalable backend services and microservices using **Java, Spring Boot, 
 - Maven, Postman, Swagger  
 - JUnit 5, Mockito  
 
----
-
-## 💼 Experience Summary
-
-### **RCG Global Services | Software Engineer 
-- Implemented secure file upload + delete using Azure Blob and MySQL  
-- Achieved **100% unit test coverage** for file modules  
-- Documented REST APIs with **Swagger/OpenAPI**
-
-### **TapQwik Pvt Ltd | Java Backend Developer
-- Developed product management & inventory system using Spring Boot + MySQL  
-- Implemented **JWT security, RBAC, BCrypt**  
-- Integrated **Stripe Payments, Twilio OTP, AWS S3**  
-- Improved backend performance by **~40%** using indexing and caching  
-- Built PDF invoice generator using **OpenPDF + Flying Saucer**  
-- Wrote backend tests using **JUnit + Mockito**
-
----
-
 ## 📫 Connect With Me
 - **Email:** thisisabhay.dev@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/abhaysinghp01/  
